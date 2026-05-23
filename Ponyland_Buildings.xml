@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+
+    <!-- ========================================================
+         ERIKOISRAKENNUS: Black Castle
+         - Korvaa: Castle (BUILDINGCLASS_CASTLE)
+         - Defense 400     — sama puolustusbonus kuin tavallinen Castle
+         - ExtraCityHitPoints 50 — kaupungille +50 HP (sama kuin Castle)
+         - +2 Science      — maaginen tietämys, alla Building_YieldChanges
+         - ArtDefineTag: PLACEHOLDER — korvaa omalla mallilla myöhemmin
+         ======================================================== -->
+    <Buildings>
+        <Row>
+            <Type>BUILDING_BLACK_CASTLE</Type>
+            <BuildingClass>BUILDINGCLASS_CASTLE</BuildingClass>
+            <PrereqTech>TECH_CHIVALRY</PrereqTech>
+            <Cost>250</Cost>
+            <GoldMaintenance>2</GoldMaintenance>
+            <Description>TXT_KEY_BUILDING_BLACK_CASTLE</Description>
+            <Civilopedia>TXT_KEY_BUILDING_BLACK_CASTLE_PEDIA</Civilopedia>
+            <Strategy>TXT_KEY_BUILDING_BLACK_CASTLE_STRATEGY</Strategy>
+            <Help>TXT_KEY_BUILDING_BLACK_CASTLE_HELP</Help>
+            <Defense>400</Defense>
+            <ExtraCityHitPoints>50</ExtraCityHitPoints>
+            <ArtDefineTag>ART_DEF_BUILDING_CASTLE</ArtDefineTag><!-- PLACEHOLDER -->
+            <IconAtlas>BW_ATLAS_1</IconAtlas><!-- PLACEHOLDER -->
+            <PortraitIndex>4</PortraitIndex><!-- PLACEHOLDER -->
+        </Row>
+    </Buildings>
+
+    <!-- +2 Tiede jokaiseen kaupunkiin jossa Black Castle on -->
+    <Building_YieldChanges>
+        <Row>
+            <BuildingType>BUILDING_BLACK_CASTLE</BuildingType>
+            <YieldType>YIELD_SCIENCE</YieldType>
+            <Yield>2</Yield>
+        </Row>
+    </Building_YieldChanges>
+
+</GameData>

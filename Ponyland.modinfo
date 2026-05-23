@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="f3a91b2c-4d7e-4f08-bcde-123456789abc" version="1">
+    <Properties>
+        <Name>Ponyland</Name>
+        <Teaser>A magical civilization led by Emma the Great, wielder of the Magic of Harmony.</Teaser>
+        <Description>Adds the Ponyland civilization with Emma the Great as leader. Features the Lunar Knight (replaces Knight), the Black Castle (replaces Castle), and the Magic of Harmony religion. Ponyland generates Faith from combat and is protected against foreign religious influence.</Description>
+        <Authors>Sinun nimesi tähän</Authors>
+        <SpecialThanks></SpecialThanks>
+        <AffectsSavedGames>1</AffectsSavedGames>
+        <MinCompatibleSaveVersion>1</MinCompatibleSaveVersion>
+        <SupportsSinglePlayer>1</SupportsSinglePlayer>
+        <SupportsMultiplayer>0</SupportsMultiplayer>
+        <SupportsHotSeat>0</SupportsHotSeat>
+        <SupportsMac>0</SupportsMac>
+        <ReloadAudioSystem>0</ReloadAudioSystem>
+        <ReloadLandmarkSystem>0</ReloadLandmarkSystem>
+        <ReloadStrategicViewSystem>0</ReloadStrategicViewSystem>
+        <ReloadUnitSystem>0</ReloadUnitSystem>
+        <AssemblyName>Ponyland</AssemblyName>
+        <ImportedByDefault>0</ImportedByDefault>
+    </Properties>
+    <Dependencies/>
+    <References/>
+    <Blocks/>
+    <Files>
+        <File>XML/Ponyland_Civilization.xml</File>
+        <File>XML/Ponyland_Units.xml</File>
+        <File>XML/Ponyland_Buildings.xml</File>
+        <File>XML/Ponyland_Religion.xml</File>
+        <File>XML/Ponyland_GameText.xml</File>
+    </Files>
+    <Actions>
+        <OnModActivated>
+            <UpdateDatabase>
+                <File>XML/Ponyland_Religion.xml</File>
+                <File>XML/Ponyland_Civilization.xml</File>
+                <File>XML/Ponyland_Units.xml</File>
+                <File>XML/Ponyland_Buildings.xml</File>
+            </UpdateDatabase>
+            <UpdateText>
+                <File>XML/Ponyland_GameText.xml</File>
+            </UpdateText>
+        </OnModActivated>
+    </Actions>
+</Mod>

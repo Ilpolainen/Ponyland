@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+
+    <!-- ========================================================
+         VÄRIT
+         ======================================================== -->
+    <Colors>
+        <Row>
+            <Type>COLOR_PLAYER_PONYLAND_ICON</Type>
+            <Red>0.55</Red>
+            <Green>0.10</Green>
+            <Blue>0.85</Blue>
+            <Alpha>1</Alpha>
+        </Row>
+        <Row>
+            <Type>COLOR_PLAYER_PONYLAND_BACKGROUND</Type>
+            <Red>0.12</Red>
+            <Green>0.04</Green>
+            <Blue>0.25</Blue>
+            <Alpha>1</Alpha>
+        </Row>
+    </Colors>
+
+    <PlayerColors>
+        <Row>
+            <Type>PLAYERCOLOR_PONYLAND</Type>
+            <PrimaryColor>COLOR_PLAYER_PONYLAND_ICON</PrimaryColor>
+            <SecondaryColor>COLOR_PLAYER_PONYLAND_BACKGROUND</SecondaryColor>
+            <TextColor>COLOR_WHITE</TextColor>
+        </Row>
+    </PlayerColors>
+
+
+    <!-- ========================================================
+         PIIRRE: Magic of Harmony
+         - FaithFromKills: jokainen taistelutappio tuottaa Faithia
+           (33 = 33% kuolleen yksikön CS-arvosta)
+         - Ilmainen Shrine pääkaupungissa (ks. Civilization_FreeBuildingClasses)
+           varmistaa uskonnon perustamisen aikaisin
+         - TODO (Lua): muiden uskontojen leviämisen esto kaupunkeihin
+         - TODO (Lua): oman uskonnon automaattinen perustaminen
+         ======================================================== -->
+    <Traits>
+        <Row>
+            <Type>TRAIT_MAGIC_OF_HARMONY</Type>
+            <Description>TXT_KEY_TRAIT_MAGIC_OF_HARMONY</Description>
+            <ShortDescription>TXT_KEY_TRAIT_MAGIC_OF_HARMONY_SHORT</ShortDescription>
+            <FaithFromKills>33</FaithFromKills>
+        </Row>
+    </Traits>
+
+
+    <!-- ========================================================
+         JOHTAJA: Emma The Great
+         - ArtDefineTag: PLACEHOLDER — korvaa omalla leader-scenellä
+         - IconAtlas / PortraitIndex: PLACEHOLDER — korvaa omilla ikoniatlasteilla
+         ======================================================== -->
+    <Leaders>
+        <Row>
+            <Type>LEADER_EMMA_THE_GREAT</Type>
+            <Description>TXT_KEY_LEADER_EMMA_THE_GREAT</Description>
+            <Civilopedia>TXT_KEY_LEADER_EMMA_THE_GREAT_PEDIA</Civilopedia>
+            <CivilopediaTag>TXT_KEY_LEADER_EMMA_THE_GREAT</CivilopediaTag>
+            <ArtDefineTag>LEADER_ELIZABETH</ArtDefineTag><!-- PLACEHOLDER -->
+            <VictoryCompetitiveness>5</VictoryCompetitiveness>
+            <WonderCompetitiveness>6</WonderCompetitiveness>
+            <MinorCivCompetitiveness>4</MinorCivCompetitiveness>
+            <Boldness>5</Boldness>
+            <DiploBalance>6</DiploBalance>
+            <WarmongerHate>7</WarmongerHate>
+            <WorkAgainstWillingness>3</WorkAgainstWillingness>
+            <WorkWithWillingness>8</WorkWithWillingness>
+            <Meanness>3</Meanness>
+            <Chattiness>6</Chattiness>
+            <PortraitIndex>5</PortraitIndex><!-- PLACEHOLDER -->
+            <IconAtlas>LEADER_ATLAS</IconAtlas><!-- PLACEHOLDER -->
+        </Row>
+    </Leaders>
+
+    <Leader_Traits>
+        <Row>
+            <LeaderType>LEADER_EMMA_THE_GREAT</LeaderType>
+            <TraitType>TRAIT_MAGIC_OF_HARMONY</TraitType>
+        </Row>
+    </Leader_Traits>
+
+    <!-- AI-persoonallisuus: uskonnollinen, tieteellinen, kulttuurinen,
+         ei halua sotia — mutta puolustaa kyllä itseään -->
+    <Leader_Flavors>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><FlavorType>FLAVOR_RELIGION</FlavorType><Flavor>9</Flavor></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><FlavorType>FLAVOR_SCIENCE</FlavorType><Flavor>7</Flavor></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><FlavorType>FLAVOR_CULTURE</FlavorType><Flavor>8</Flavor></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><FlavorType>FLAVOR_MILITARY</FlavorType><Flavor>5</Flavor></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><FlavorType>FLAVOR_WONDER</FlavorType><Flavor>6</Flavor></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><FlavorType>FLAVOR_GROWTH</FlavorType><Flavor>6</Flavor></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><FlavorType>FLAVOR_GOLD</FlavorType><Flavor>5</Flavor></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><FlavorType>FLAVOR_DIPLOMACY</FlavorType><Flavor>7</Flavor></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><FlavorType>FLAVOR_SPACESHIP</FlavorType><Flavor>5</Flavor></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><FlavorType>FLAVOR_OFFENSE</FlavorType><Flavor>4</Flavor></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><FlavorType>FLAVOR_DEFENSE</FlavorType><Flavor>7</Flavor></Row>
+    </Leader_Flavors>
+
+    <Leader_MajorCivApproachBiases>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><MajorCivApproachType>MAJOR_CIV_APPROACH_WAR</MajorCivApproachType><Bias>3</Bias></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><MajorCivApproachType>MAJOR_CIV_APPROACH_HOSTILE</MajorCivApproachType><Bias>3</Bias></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><MajorCivApproachType>MAJOR_CIV_APPROACH_DECEPTIVE</MajorCivApproachType><Bias>4</Bias></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><MajorCivApproachType>MAJOR_CIV_APPROACH_GUARDED</MajorCivApproachType><Bias>5</Bias></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><MajorCivApproachType>MAJOR_CIV_APPROACH_AFRAID</MajorCivApproachType><Bias>4</Bias></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><MajorCivApproachType>MAJOR_CIV_APPROACH_FRIENDLY</MajorCivApproachType><Bias>8</Bias></Row>
+        <Row><LeaderType>LEADER_EMMA_THE_GREAT</LeaderType><MajorCivApproachType>MAJOR_CIV_APPROACH_NEUTRAL</MajorCivApproachType><Bias>6</Bias></Row>
+    </Leader_MajorCivApproachBiases>
+
+
+    <!-- ========================================================
+         SIVILISAATIO: Ponyland
+         - ArtDefineTag / ikonit: PLACEHOLDER — korvaa omilla asseteilla
+         ======================================================== -->
+    <Civilizations>
+        <Row>
+            <Type>CIVILIZATION_PONYLAND</Type>
+            <Description>TXT_KEY_CIV_PONYLAND_DESC</Description>
+            <ShortDescription>TXT_KEY_CIV_PONYLAND_SHORT_DESC</ShortDescription>
+            <Adjective>TXT_KEY_CIV_PONYLAND_ADJECTIVE</Adjective>
+            <Civilopedia>TXT_KEY_CIV_PONYLAND_PEDIA</Civilopedia>
+            <CivilopediaTag>TXT_KEY_CIV_PONYLAND</CivilopediaTag>
+            <DefaultPlayerColor>PLAYERCOLOR_PONYLAND</DefaultPlayerColor>
+            <ArtDefineTag>ART_DEF_CIVILIZATION_ENGLAND</ArtDefineTag><!-- PLACEHOLDER -->
+            <ArtStyleType>ARTSTYLE_EUROPEAN</ArtStyleType>
+            <ArtStyleSuffix>_EURO</ArtStyleSuffix>
+            <ArtStylePrefix>EUROPEAN </ArtStylePrefix>
+            <PortraitIndex>3</PortraitIndex><!-- PLACEHOLDER -->
+            <IconAtlas>CIV_COLOR_ATLAS</IconAtlas><!-- PLACEHOLDER -->
+            <AlphaIconAtlas>CIV_ALPHA_ATLAS</AlphaIconAtlas><!-- PLACEHOLDER -->
+            <MapImage>MapEngland512.dds</MapImage><!-- PLACEHOLDER -->
+            <DawnOfManQuote>TXT_KEY_CIV_PONYLAND_DOM_QUOTE</DawnOfManQuote>
+            <DawnOfManImage>DawnOfManEgypt.dds</DawnOfManImage><!-- PLACEHOLDER -->
+        </Row>
+    </Civilizations>
+
+    <Civilization_Leaders>
+        <Row>
+            <CivilizationType>CIVILIZATION_PONYLAND</CivilizationType>
+            <LeaderheadType>LEADER_EMMA_THE_GREAT</LeaderheadType>
+        </Row>
+    </Civilization_Leaders>
+
+    <!-- Erikoisyksikkö korvaa Knightin -->
+    <Civilization_UnitClassOverrides>
+        <Row>
+            <CivilizationType>CIVILIZATION_PONYLAND</CivilizationType>
+            <UnitClassType>UNITCLASS_KNIGHT</UnitClassType>
+            <UnitType>UNIT_LUNAR_KNIGHT</UnitType>
+        </Row>
+    </Civilization_UnitClassOverrides>
+
+    <!-- Erikoisrakennus korvaa Castlen -->
+    <Civilization_BuildingClassOverrides>
+        <Row>
+            <CivilizationType>CIVILIZATION_PONYLAND</CivilizationType>
+            <BuildingClassType>BUILDINGCLASS_CASTLE</BuildingClassType>
+            <BuildingType>BUILDING_BLACK_CASTLE</BuildingType>
+        </Row>
+    </Civilization_BuildingClassOverrides>
+
+    <!-- Ilmainen Shrine pääkaupunkiin heti alussa
+         -> tuottaa Faithia turn 1:stä, mahdollistaa uskonnon perustamisen ennen muita -->
+    <Civilization_FreeBuildingClasses>
+        <Row>
+            <CivilizationType>CIVILIZATION_PONYLAND</CivilizationType>
+            <BuildingClassType>BUILDINGCLASS_SHRINE</BuildingClassType>
+        </Row>
+    </Civilization_FreeBuildingClasses>
+
+    <!-- Kaupunkien nimet -->
+    <Civilization_CityNames>
+        <Row><CivilizationType>CIVILIZATION_PONYLAND</CivilizationType><CityName>TXT_KEY_CITY_NAME_CANTERLOT</CityName></Row>
+        <Row><CivilizationType>CIVILIZATION_PONYLAND</CivilizationType><CityName>TXT_KEY_CITY_NAME_PONYVILLE</CityName></Row>
+        <Row><CivilizationType>CIVILIZATION_PONYLAND</CivilizationType><CityName>TXT_KEY_CITY_NAME_CLOUDSDALE</CityName></Row>
+        <Row><CivilizationType>CIVILIZATION_PONYLAND</CivilizationType><CityName>TXT_KEY_CITY_NAME_MANEHATTAN</CityName></Row>
+        <Row><CivilizationType>CIVILIZATION_PONYLAND</CivilizationType><CityName>TXT_KEY_CITY_NAME_FILLYDELPHIA</CityName></Row>
+        <Row><CivilizationType>CIVILIZATION_PONYLAND</CivilizationType><CityName>TXT_KEY_CITY_NAME_APPLELOOSA</CityName></Row>
+        <Row><CivilizationType>CIVILIZATION_PONYLAND</CivilizationType><CityName>TXT_KEY_CITY_NAME_CRYSTAL_EMPIRE</CityName></Row>
+        <Row><CivilizationType>CIVILIZATION_PONYLAND</CivilizationType><CityName>TXT_KEY_CITY_NAME_DODGE_JUNCTION</CityName></Row>
+        <Row><CivilizationType>CIVILIZATION_PONYLAND</CivilizationType><CityName>TXT_KEY_CITY_NAME_BALTIMARE</CityName></Row>
+        <Row><CivilizationType>CIVILIZATION_PONYLAND</CivilizationType><CityName>TXT_KEY_CITY_NAME_LOS_PEGASUS</CityName></Row>
+    </Civilization_CityNames>
+
+    <!-- Vakoojien nimet -->
+    <Civilization_SpyNames>
+        <Row><CivilizationType>CIVILIZATION_PONYLAND</CivilizationType><SpyName>TXT_KEY_SPY_NAME_PONYLAND_0</SpyName></Row>
+        <Row><CivilizationType>CIVILIZATION_PONYLAND</CivilizationType><SpyName>TXT_KEY_SPY_NAME_PONYLAND_1</SpyName></Row>
+        <Row><CivilizationType>CIVILIZATION_PONYLAND</CivilizationType><SpyName>TXT_KEY_SPY_NAME_PONYLAND_2</SpyName></Row>
+        <Row><CivilizationType>CIVILIZATION_PONYLAND</CivilizationType><SpyName>TXT_KEY_SPY_NAME_PONYLAND_3</SpyName></Row>
+        <Row><CivilizationType>CIVILIZATION_PONYLAND</CivilizationType><SpyName>TXT_KEY_SPY_NAME_PONYLAND_4</SpyName></Row>
+    </Civilization_SpyNames>
+
+</GameData>

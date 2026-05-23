@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+    <Language_en_US>
+
+        <!-- ==================== SIVILISAATIO ==================== -->
+        <Row Tag="TXT_KEY_CIV_PONYLAND_DESC">
+            <Text>Ponyland</Text>
+        </Row>
+        <Row Tag="TXT_KEY_CIV_PONYLAND_SHORT_DESC">
+            <Text>Ponyland</Text>
+        </Row>
+        <Row Tag="TXT_KEY_CIV_PONYLAND_ADJECTIVE">
+            <Text>Ponylander</Text>
+        </Row>
+        <Row Tag="TXT_KEY_CIV_PONYLAND_PEDIA">
+            <Text>Ponyland is a realm of ancient magic and harmony, where arcane knowledge is woven into the very fabric of society. Its cities rise like dark jewels across the land, their spires reaching toward the stars from which their power is drawn.</Text>
+        </Row>
+        <Row Tag="TXT_KEY_CIV_PONYLAND_DOM_QUOTE">
+            <Text>O mighty Emma, ruler of Ponyland! The stars themselves bow to your wisdom, and the ancient magic of harmony flows through your people. Lead us to glory, and may your enemies tremble before the light of your sorcery.[NEWLINE][NEWLINE]— From the Chronicles of Ponyland</Text>
+        </Row>
+
+        <!-- ==================== JOHTAJA ==================== -->
+        <Row Tag="TXT_KEY_LEADER_EMMA_THE_GREAT">
+            <Text>Emma the Great</Text>
+        </Row>
+        <Row Tag="TXT_KEY_LEADER_EMMA_THE_GREAT_PEDIA">
+            <Text>Emma the Great is the legendary ruler of Ponyland, said to have first harnessed the Magic of Harmony and forged it into a force that could repel any foreign influence. Under her reign, Ponyland's spires grew ever taller, its scholars ever wiser, and its knights ever more fearsome.</Text>
+        </Row>
+
+        <!-- ==================== PIIRRE ==================== -->
+        <Row Tag="TXT_KEY_TRAIT_MAGIC_OF_HARMONY_SHORT">
+            <Text>Magic of Harmony</Text>
+        </Row>
+        <Row Tag="TXT_KEY_TRAIT_MAGIC_OF_HARMONY">
+            <Text>Gains [ICON_PEACE] Faith when defeating enemies. Starts with a free Shrine in the Capital, allowing early founding of [COLOR_POSITIVE_TEXT]Magic of Harmony[ENDCOLOR]. Foreign religions cannot spread into Ponyland's cities.</Text>
+        </Row>
+
+        <!-- ==================== LUNAR KNIGHT ==================== -->
+        <Row Tag="TXT_KEY_UNIT_LUNAR_KNIGHT">
+            <Text>Lunar Knight</Text>
+        </Row>
+        <Row Tag="TXT_KEY_UNIT_LUNAR_KNIGHT_PEDIA">
+            <Text>The Lunar Knights are the elite mounted warriors of Ponyland, unicorn riders who channel the magic of the night sky into devastating lightning strikes. Faster than any ordinary knight and capable of both melee defense and ranged magical attacks, they are the cornerstone of Ponyland's military might.</Text>
+        </Row>
+        <Row Tag="TXT_KEY_UNIT_LUNAR_KNIGHT_STRATEGY">
+            <Text>The Lunar Knight replaces the Knight. It has greater Movement (4 vs 3), a Ranged Attack (25 strength, range 2) representing magical lightning, and strong melee defense. Use it to harass enemies from a distance before closing in.</Text>
+        </Row>
+        <Row Tag="TXT_KEY_UNIT_LUNAR_KNIGHT_HELP">
+            <Text>Unique unit of Ponyland. Replaces the Knight. Moves faster and can attack at range with magical lightning, while retaining strong melee defense.</Text>
+        </Row>
+
+        <!-- ==================== BLACK CASTLE ==================== -->
+        <Row Tag="TXT_KEY_BUILDING_BLACK_CASTLE">
+            <Text>Black Castle</Text>
+        </Row>
+        <Row Tag="TXT_KEY_BUILDING_BLACK_CASTLE_PEDIA">
+            <Text>The Black Castles of Ponyland are more than fortifications — they are repositories of arcane knowledge. Built from dark obsidian quarried in the shadow of ancient ley lines, they amplify magical study and make any city that contains one nearly impregnable.</Text>
+        </Row>
+        <Row Tag="TXT_KEY_BUILDING_BLACK_CASTLE_STRATEGY">
+            <Text>The Black Castle replaces the Castle. It provides the same defensive bonuses but also generates +2 [ICON_RESEARCH] Science, representing the arcane libraries housed within its towers.</Text>
+        </Row>
+        <Row Tag="TXT_KEY_BUILDING_BLACK_CASTLE_HELP">
+            <Text>Unique building of Ponyland. Replaces the Castle. Provides city defense and +2 [ICON_RESEARCH] Science.</Text>
+        </Row>
+
+        <!-- ==================== USKONTO ==================== -->
+        <Row Tag="TXT_KEY_RELIGION_MAGIC_OF_HARMONY">
+            <Text>Magic of Harmony</Text>
+        </Row>
+
+        <!-- ==================== KAUPUNKIEN NIMET ==================== -->
+        <Row Tag="TXT_KEY_CITY_NAME_CANTERLOT">
+            <Text>Canterlot</Text>
+        </Row>
+        <Row Tag="TXT_KEY_CITY_NAME_PONYVILLE">
+            <Text>Ponyville</Text>
+        </Row>
+        <Row Tag="TXT_KEY_CITY_NAME_CLOUDSDALE">
+            <Text>Cloudsdale</Text>
+        </Row>
+        <Row Tag="TXT_KEY_CITY_NAME_MANEHATTAN">
+            <Text>Manehattan</Text>
+        </Row>
+        <Row Tag="TXT_KEY_CITY_NAME_FILLYDELPHIA">
+            <Text>Fillydelphia</Text>
+        </Row>
+        <Row Tag="TXT_KEY_CITY_NAME_APPLELOOSA">
+            <Text>Appleloosa</Text>
+        </Row>
+        <Row Tag="TXT_KEY_CITY_NAME_CRYSTAL_EMPIRE">
+            <Text>Crystal Empire</Text>
+        </Row>
+        <Row Tag="TXT_KEY_CITY_NAME_DODGE_JUNCTION">
+            <Text>Dodge Junction</Text>
+        </Row>
+        <Row Tag="TXT_KEY_CITY_NAME_BALTIMARE">
+            <Text>Baltimare</Text>
+        </Row>
+        <Row Tag="TXT_KEY_CITY_NAME_LOS_PEGASUS">
+            <Text>Los Pegasus</Text>
+        </Row>
+
+        <!-- ==================== VAKOOJIEN NIMET ==================== -->
+        <Row Tag="TXT_KEY_SPY_NAME_PONYLAND_0"><Text>Shadowstep</Text></Row>
+        <Row Tag="TXT_KEY_SPY_NAME_PONYLAND_1"><Text>Nightwhisper</Text></Row>
+        <Row Tag="TXT_KEY_SPY_NAME_PONYLAND_2"><Text>Moonveil</Text></Row>
+        <Row Tag="TXT_KEY_SPY_NAME_PONYLAND_3"><Text>Starcloak</Text></Row>
+        <Row Tag="TXT_KEY_SPY_NAME_PONYLAND_4"><Text>Duskrunner</Text></Row>
+
+    </Language_en_US>
+</GameData>

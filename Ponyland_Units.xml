@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+
+    <!-- ========================================================
+         ERIKOISYKSIKKÖ: Lunar Knight
+         - Korvaa: Knight (UNITCLASS_KNIGHT)
+         - Combat 20  — sama kuin Knight, melee-puolustus lähitaistelussa
+         - RangedCombat 25 — taikaiskut, hieman Knight-tasoa vahvempi
+         - Range 2    — hyökkää kahden ruudun päähän
+         - Moves 4    — Knight on 3, tässä +1 liike
+         - Vanhenee:  Military Science (sama kuin Knight)
+         - Päivittyy: Cavalry
+         - UnitArtInfo: PLACEHOLDER — korvaa omalla NIF-mallilla myöhemmin
+         ======================================================== -->
+    <Units>
+        <Row>
+            <Class>UNITCLASS_KNIGHT</Class>
+            <Type>UNIT_LUNAR_KNIGHT</Type>
+            <PrereqTech>TECH_CHIVALRY</PrereqTech>
+            <ObsoleteTech>TECH_MILITARY_SCIENCE</ObsoleteTech>
+            <Combat>20</Combat>
+            <RangedCombat>25</RangedCombat>
+            <Range>2</Range>
+            <Moves>4</Moves>
+            <CombatClass>UNITCOMBAT_MOUNTED</CombatClass>
+            <Domain>DOMAIN_LAND</Domain>
+            <DefaultUnitAI>UNITAI_ATTACK</DefaultUnitAI>
+            <Description>TXT_KEY_UNIT_LUNAR_KNIGHT</Description>
+            <Civilopedia>TXT_KEY_UNIT_LUNAR_KNIGHT_PEDIA</Civilopedia>
+            <Strategy>TXT_KEY_UNIT_LUNAR_KNIGHT_STRATEGY</Strategy>
+            <Help>TXT_KEY_UNIT_LUNAR_KNIGHT_HELP</Help>
+            <MilitarySupport>true</MilitarySupport>
+            <MilitaryProduction>true</MilitaryProduction>
+            <Pillage>true</Pillage>
+            <UpgradeUnitClass>UNITCLASS_CAVALRY</UpgradeUnitClass>
+            <GoodyHutUpgradeUnitClass>UNITCLASS_CAVALRY</GoodyHutUpgradeUnitClass>
+            <Cost>120</Cost>
+            <Maintenance>2</Maintenance>
+            <UnitArtInfo>ART_DEF_UNIT_KNIGHT</UnitArtInfo><!-- PLACEHOLDER -->
+            <UnitArtInfoCulturalVariation>false</UnitArtInfoCulturalVariation>
+            <UnitArtInfoEraVariation>false</UnitArtInfoEraVariation>
+            <IconAtlas>UNIT_ATLAS_1</IconAtlas><!-- PLACEHOLDER -->
+            <PortraitIndex>9</PortraitIndex><!-- PLACEHOLDER -->
+        </Row>
+    </Units>
+
+    <!-- Lunar Knight saa syntyessään Accuracy I -promotionin (ranged-tarkkuus).
+         Voit lisätä tai vaihtaa tähän sopivamman promotionin. -->
+    <Unit_FreePromotions>
+        <Row>
+            <UnitType>UNIT_LUNAR_KNIGHT</UnitType>
+            <PromotionType>PROMOTION_ACCURACY_1</PromotionType>
+        </Row>
+    </Unit_FreePromotions>
+
+</GameData>

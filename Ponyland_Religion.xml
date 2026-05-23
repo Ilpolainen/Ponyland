@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+
+    <!-- ========================================================
+         USKONTO: Magic of Harmony
+         - Rekisteröi pelin uskontoluetteloon
+         - Itse perustaminen tapahtuu normaalisti (pelaaja valitsee kun
+           Faith-raja täyttyy), tai automaattisesti Lua-skriptillä
+         - TODO (Lua): automaattinen perustaminen Ponyland-sivilisaatiolle
+         - TODO (Lua): Foreign Religious Pressure = 0 Ponyland-kaupungeissa
+         - IconAtlas / PortraitIndex: PLACEHOLDER — korvaa omilla ikoniatlasteilla
+         ======================================================== -->
+    <Religions>
+        <Row>
+            <Type>RELIGION_MAGIC_OF_HARMONY</Type>
+            <Description>TXT_KEY_RELIGION_MAGIC_OF_HARMONY</Description>
+            <IconAtlas>RELIGION_ATLAS</IconAtlas><!-- PLACEHOLDER -->
+            <PortraitIndex>0</PortraitIndex><!-- PLACEHOLDER -->
+        </Row>
+    </Religions>
+
+</GameData>
